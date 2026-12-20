@@ -1,1 +1,1 @@
-const STATUS = { lastRun: '2026-12-20T19:51:16.006Z', taskNextRun: '12-21 03:56', taskState: 'Ready', nodeExit: 0, synced: '2026-12-21T03:51:17.1608973+08:00' };
+const STATUS = { lastRun: '2026-12-20T20:36:14.694Z', taskNextRun: '12-21 04:51', taskState: 'Ready', nodeExit: 1, synced: '2026-12-21T04:46:50.3411590+08:00' };
